@@ -1064,3 +1064,9 @@ p:last-child {
     transform: none;
   }
 }
+
+/* ---------- عزل الأرقام والساعات (bidi) ---------- */
+bdi[dir="ltr"] {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
