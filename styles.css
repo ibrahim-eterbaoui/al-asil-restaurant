@@ -1027,6 +1027,17 @@ p:last-child {
     gap: 16px 28px;
   }
 
+  .tabs {
+    flex-wrap: nowrap;
+    width: 100%;
+    border-radius: 14px;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .tab {
+    padding: 9px 16px;
+  }
+
   .dishes {
     grid-template-columns: 1fr;
   }
