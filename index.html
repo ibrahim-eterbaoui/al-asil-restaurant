@@ -22,6 +22,8 @@
 <body>
 <a class="skip-link" href="#main">تجاوز إلى المحتوى</a>
 
+<div class="demo-banner" role="note"><strong>نموذج تجريبي:</strong> الأسماء والأرقام والأثمنة مؤقتة، والمعلومات والعنوان غير حقيقية.</div>
+
 <header class="site-header" id="siteHeader">
   <div class="wrap header__inner">
     <a class="brand" href="#top" aria-label="مطعم الأصيل — الصفحة الرئيسية">
@@ -42,9 +44,7 @@
       <a href="#booking">حجز طاولة</a>
     </nav>
 
-    <a class="btn btn--sm btn--solid header__cta" data-cfg-href="phoneLink" href="tel:+212522456789">
-      <span aria-hidden="true">☎</span> <bdi dir="ltr"><span data-cfg="phone">+212 522 45 67 89</span></bdi>
-    </a>
+    <span class="btn btn--sm btn--solid header__cta contact-placeholder">رقم تجريبي</span>
   </div>
 </header>
 
@@ -73,7 +73,7 @@
         </div>
         <div>
           <dt>الحجز</dt>
-          <dd><a data-cfg-href="phoneLink" href="tel:+212522456789"><bdi dir="ltr"><span data-cfg="phone">+212 522 45 67 89</span></bdi></a></dd>
+          <dd><span class="contact-placeholder">رقم تجريبي غير صالح للتواصل</span></dd>
         </div>
       </dl>
     </div>
@@ -332,8 +332,7 @@
           <div class="mapcard__body">
             <p class="mapcard__addr" data-cfg="address">12 شارع الزرقطوني، حي المعاريف، الدار البيضاء</p>
             <div class="mapcard__actions">
-              <a class="btn btn--solid btn--sm" data-cfg-href="mapLink" href="https://www.google.com/maps/search/?api=1&query=Al+Asil+Restaurant+Casablanca" target="_blank" rel="noopener">افتح فـ الخرائط</a>
-              <a class="btn btn--ghost btn--sm" data-cfg-href="phoneLink" href="tel:+212522456789">عيّط علينا</a>
+              <span class="contact-placeholder">العنوان تجريبي وغير صالح للتوجيه</span>
             </div>
             <p class="mapcard__hint">باركينغ فـ الشارع الجانبي بعد 18:00.</p>
           </div>
@@ -349,21 +348,19 @@
         <p class="eyebrow">حجز طاولة</p>
         <h2 class="h2">خلّي ليك بلاصة</h2>
         <p>
-          عيّن لينا النهار والساعة وعدد الناس، وغادي نتصلو بيك للتأكيد.
-          لليام والأعياد، الحجز كيتم غير بالتليفون.
+          جرّب تعمير النموذج، غير باش تشوف الشكل. هاد الموقع تجريبي وما كيتوصل حتى واحد بالمعلومات.
         </p>
         <p class="booking__phone">
-          <a data-cfg-href="phoneLink" href="tel:+212522456789"><bdi dir="ltr"><span data-cfg="phone">+212 522 45 67 89</span></bdi></a>
+          <span class="contact-placeholder">رقم تجريبي غير صالح للتواصل</span>
         </p>
         <p class="booking__actions">
-          <a class="btn btn--ghost btn--sm" data-cfg-href="whatsapp" href="https://wa.me/212522456789" target="_blank" rel="noopener">صيفط رسالة واتساب</a>
+          <span class="contact-placeholder">واتساب غير مفعّل في هذا النموذج</span>
         </p>
       </div>
 
       <form class="form" id="bookingForm" novalidate>
         <p class="form__note" role="note">
-          <strong>ملاحظة:</strong> هاد الاستمارة للعرض فقط — ما كتصيفطش الطلب دابا.
-          باش تأكد الحجز، عيّط على الرقم فوق، ولا صيفط لينا رسالة فالواتساب.
+          <strong>ملاحظة:</strong> هذا نموذج تجريبي فقط. المعلومات التي تدخلها لا تُرسل لأي جهة ولا تُحفظ، ولا يتم تأكيد أي حجز.
         </p>
         <div class="field-row">
           <div class="field">
@@ -398,7 +395,7 @@
           <label for="bk-notes">شي حاجة نعرفوها؟ (اختياري)</label>
           <textarea id="bk-notes" name="notes" rows="3" placeholder="طاولة هادية، كرسي لولد صغير، عيد ميلاد…"></textarea>
         </div>
-        <button class="btn btn--solid form__submit" type="submit">صيفط طلب الحجز</button>
+        <button class="btn btn--solid form__submit" type="submit">جرّب النموذج</button>
         <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
       </form>
     </div>
@@ -411,7 +408,7 @@
     <div class="footer__brand">
       <span class="brand__name" data-cfg="name">مطعم الأصيل</span>
       <p data-cfg="address">12 شارع الزرقطوني، حي المعاريف، الدار البيضاء</p>
-      <p><a data-cfg-href="phoneLink" href="tel:+212522456789"><bdi dir="ltr"><span data-cfg="phone">+212 522 45 67 89</span></bdi></a></p>
+      <p><span class="contact-placeholder">رقم تجريبي غير صالح للتواصل</span></p>
     </div>
     <nav class="footer__nav" aria-label="روابط الفوتر">
       <a href="#about">من نحن</a>
