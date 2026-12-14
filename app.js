@@ -149,21 +149,8 @@
         return;
       }
 
-      var name = (document.getElementById("bk-name") || {}).value || "";
-      var date = (document.getElementById("bk-date") || {}).value || "";
-      var time = (document.getElementById("bk-time") || {}).value || "";
-      var guests = (document.getElementById("bk-guests") || {}).value || "";
-      var phone = (cfg.phone || "").trim();
-
-      // FSI/PDI: كنعزلو الأرقام باش ما يتقلبش ترتيبهم فالنص العربي
-      var iso = function (v) { return "\u2068" + v + "\u2069"; };
-
       status.className = "form__status is-ok";
-      status.textContent =
-        "شكراً " + name.trim() + "، طلبك جاهز: " + iso(date) + " على " + iso(time) +
-        "، " + iso(guests) + " أشخاص. " +
-        "الاستمارة ما كتصيفطش الطلب أوتوماتيكياً — عيّط على " + iso(phone) +
-        " ولا صيفط رسالة فالواتساب باش نأكدو ليك الطاولة.";
+      status.textContent = "هذا نموذج تجريبي فقط. لم يتم إرسال أي معلومات ولم يتم تأكيد أي حجز.";
     });
   }
 
